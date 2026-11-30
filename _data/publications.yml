@@ -1,6 +1,37 @@
 # Auto-updated by scripts/fetch_publications.py
-# Last updated: 2026-11-23
+# Last updated: 2026-11-30
 
+- title: High-density, Identified Cell Recordings from Motor Cortex of Awake Behaving
+    Macaques using Multiple 1024-channel CMOS Probes.
+  authors: G. Angotzi, A. M. Baker, M. Vincenzi, G. Orban et al.
+  venue: IEEE transactions on bio-medical engineering
+  year: 2026
+  type: journal
+  tags:
+  - cortex
+  - motor
+  doi: 10.1109/tbme.2026.3694160
+- title: 'ACORN: Adaptive Consensus of Repeated Clusterings Identifies Pyramidal Neurons
+    and Interneurons in the Primate Motor Cortex Based on Extracellular Spike Waveforms'
+  authors: Z. Soltesz, V. Tenorio, Takamichi Tohyama, A. M. Baker et al.
+  venue: eNeuro
+  year: 2026
+  type: journal
+  tags:
+  - spike
+  - cortex
+  - motor
+  doi: 10.1523/ENEURO.0394-25.2026
+- title: High-density, Identified Cell Recordings from Motor Cortex of Awake Behaving
+    Macaques using 1024-channel SiNAPS-NHP Probes
+  authors: G. Angotzi, A. M. Baker, M. Vincenzi, G. Orbán et al.
+  venue: bioRxiv
+  year: 2025
+  type: journal
+  tags:
+  - cortex
+  - motor
+  doi: 10.1101/2025.07.22.665434
 - title: Rotational dynamics in subcortical systems during reach
   authors: Tenório, V.S.G.M., Baker, S.N.
   venue: UK Sensorimotor Conference
@@ -37,8 +68,8 @@
   year: 2019
   type: journal
   tags:
-  - confidentiality
   - iot
+  - confidentiality
   doi: 10.1109/SBESC49506.2019.9046097
 - title: Sensitivity Analysis of Controlled-Temperature Thermoresistive-based Radiometers
   authors: Savio A. Oliveira, V. Tenorio, R. Freire
@@ -47,6 +78,6 @@
   year: 2019
   type: journal
   tags:
-  - instrumentation
   - radiometer
+  - instrumentation
   doi: 10.1109/INSCIT.2019.8868453
