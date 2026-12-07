@@ -1,5 +1,5 @@
 # Auto-updated by scripts/fetch_publications.py
-# Last updated: 2026-11-30
+# Last updated: 2026-12-07
 
 - title: High-density, Identified Cell Recordings from Motor Cortex of Awake Behaving
     Macaques using Multiple 1024-channel CMOS Probes.
@@ -8,8 +8,8 @@
   year: 2026
   type: journal
   tags:
-  - cortex
   - motor
+  - cortex
   doi: 10.1109/tbme.2026.3694160
 - title: 'ACORN: Adaptive Consensus of Repeated Clusterings Identifies Pyramidal Neurons
     and Interneurons in the Primate Motor Cortex Based on Extracellular Spike Waveforms'
@@ -18,9 +18,9 @@
   year: 2026
   type: journal
   tags:
-  - spike
-  - cortex
   - motor
+  - cortex
+  - spike
   doi: 10.1523/ENEURO.0394-25.2026
 - title: High-density, Identified Cell Recordings from Motor Cortex of Awake Behaving
     Macaques using 1024-channel SiNAPS-NHP Probes
@@ -29,8 +29,8 @@
   year: 2025
   type: journal
   tags:
-  - cortex
   - motor
+  - cortex
   doi: 10.1101/2025.07.22.665434
 - title: Rotational dynamics in subcortical systems during reach
   authors: Tenório, V.S.G.M., Baker, S.N.
